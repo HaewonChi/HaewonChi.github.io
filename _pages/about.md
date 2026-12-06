@@ -36,7 +36,7 @@ I work at the intersection of <strong>hydrologic remote sensing</strong>, <stron
 
 <span class='anchor' id='-news'></span>
 # 🔥 News
-- *2026.08*: &nbsp;🎉 Our paper on crop yield estimation in the Canadian Prairies was accepted in **Agricultural and Forest Meteorology**!
+- *2026.12*: &nbsp;🎉 Our paper on crop yield estimation in the Canadian Prairies was published in **Agricultural and Forest Meteorology**!
 - *2025.12*: &nbsp;🎉 Presenting a poster at the **AGU 2025 Fall Meeting**  
   [View abstract](https://agu.confex.com/agu/agu25/meetingapp.cgi/Paper/1899125)
 - *2024.01*: &nbsp;🎉 Our paper on assimilating GRACE total water storage into CLM5-BGC was published in **Journal of Hydrology**!  
@@ -48,8 +48,11 @@ I work at the intersection of <strong>hydrologic remote sensing</strong>, <stron
 <!-- Paper 3 -->
 <p>
 [3] <em><strong> Chi, H.</strong></em>, Guan, K., Lin, Z., Zhang, J., Wang, S., Mezbahuddin, S., Zhou, Q., & Zhao, K. (2026).  
-Spatiotemporal yield estimation of four major crops in the Canadian Prairies using remote sensing and environmental data.
-<strong><em>Agricultural and Forest Meteorology (Accepted)</em></strong><br>
+Robust spatiotemporal yield estimation of four Canadian Prairie crops with a multi-source CNN-transformer.
+<strong><em>Agricultural and Forest Meteorology</em></strong>, 111447.  
+<a href="https://doi.org/10.1016/j.agrformet.2026.111447" style="color:#000000; text-decoration:underline;">
+  doi:10.1016/j.agrformet.2026.111447
+</a><br>
 
 <details>
   <summary style="color:#555; cursor:pointer; margin-top:0.4em;">
@@ -133,7 +136,10 @@ Hydrological drought risk assessment for climate change adaptation in South Kore
 <span class='anchor' id='-educations'></span>
 # 📖 Educations
 - *2026.08 – Present*, Ph.D. student in Civil and Environmental Engineering, <a href="https://cee.illinois.edu/" style="color: #000000; text-decoration: none;font-weight: bold;">UIUC</a>. (Advisor: <a href="https://cee.illinois.edu/directory/profile/barros" style="color: #000000; text-decoration: none;font-weight: bold;">Prof. Ana P. Barros</a>)
-- *2023.05 – 2026.08*, Research Assistant in Natural Resources and Environmental Sciences, <a href="https://nres.illinois.edu/" style="color: #000000; text-decoration: none;font-weight: bold;">UIUC</a>. (Advisor: <a href="http://faculty.nres.illinois.edu/~kaiyuguan/" style="color: #000000; text-decoration: none;font-weight: bold;">Prof. Kaiyu Guan</a>)
 - *2021.03 – 2022.02*, M.S. in Civil and Environmental Engineering, <a href="https://civil.yonsei.ac.kr/civil_en/index.do" style="color: #000000; text-decoration: none;font-weight: bold;">Yonsei University</a>. (Advisor: <a href="https://hecl.yonsei.ac.kr/" style="color: #000000; text-decoration: none;font-weight: bold;">Prof. Yeonjoo Kim</a>)
 - *2016.03 – 2021.02*, B.S. in Interdisciplinary Eco Science, <a href="https://www.sungshin.ac.kr/dmse/index" style="color: #000000; text-decoration: none;font-weight: bold;">Sungshin Women's University</a>.
+
+<span class='anchor' id='-research-experience'></span>
+# 🔬 Research Experience
+- *2023.05 – 2026.08*, Research Assistant in Natural Resources and Environmental Sciences, <a href="https://nres.illinois.edu/" style="color: #000000; text-decoration: none;font-weight: bold;">UIUC</a>. (Advisor: <a href="http://faculty.nres.illinois.edu/~kaiyuguan/" style="color: #000000; text-decoration: none;font-weight: bold;">Prof. Kaiyu Guan</a>)
 
